@@ -1,4 +1,4 @@
-|Repo name| Workwlow status | Duration |
+| Repo name | Workflow status | Duration |
 |---|---|---|
 |[vc-deploy-apps](https://github.com/VirtoCommerce/vc-deploy-apps)|[![Workflow badge](https://github.com/VirtoCommerce/vc-deploy-apps/workflows/Platform%20Image%20Kustomization/badge.svg)](https://github.com/VirtoCommerce/vc-deploy-apps/actions/runs/148411776)|0m 16s|
 |[vc-module-demo-features](https://github.com/VirtoCommerce/vc-module-demo-features)|[![Workflow badge](https://github.com/VirtoCommerce/vc-module-demo-features/workflows/Module%20deployment/badge.svg)](https://github.com/VirtoCommerce/vc-module-demo-features/actions/runs/398774298)|1m 41s|
