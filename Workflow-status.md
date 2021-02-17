@@ -1,6 +1,6 @@
 | Repo name | Workflow status | Runs at | Duration |
 |---|---|---|---|
-|[vc-github-actions](https://github.com/VirtoCommerce/vc-github-actions)|[![Workflow badge](https://github.com/VirtoCommerce/vc-github-actions/workflows/Dashboard%20Update/badge.svg)](https://github.com/VirtoCommerce/vc-github-actions/actions/runs/574264664)|2021-02-17T08:48:41Z|NaNm NaNs|
+|[vc-github-actions](https://github.com/VirtoCommerce/vc-github-actions)|[![Workflow badge](https://github.com/VirtoCommerce/vc-github-actions/workflows/Dashboard%20Update/badge.svg)](https://github.com/VirtoCommerce/vc-github-actions/actions/runs/574282633)|2021-02-17T08:56:08Z|NaNm NaNs|
 |[vc-github-actions](https://github.com/VirtoCommerce/vc-github-actions)|[![Workflow badge](https://github.com/VirtoCommerce/vc-github-actions/workflows/Deploy%20Github%20Actions/badge.svg)](https://github.com/VirtoCommerce/vc-github-actions/actions/runs/557518134)|2021-02-11T10:35:35Z|1m 25s|
 |[vc-github-actions](https://github.com/VirtoCommerce/vc-github-actions)|[![Workflow badge](https://github.com/VirtoCommerce/vc-github-actions/workflows/Docker%20Environment%20+%20E2E/badge.svg)](https://github.com/VirtoCommerce/vc-github-actions/actions/runs/558348929)|2021-02-11T16:12:18Z|7m 1s|
 |[vc-github-actions](https://github.com/VirtoCommerce/vc-github-actions)|[![Workflow badge](https://github.com/VirtoCommerce/vc-github-actions/workflows/Test%20get-image-version/badge.svg)](https://github.com/VirtoCommerce/vc-github-actions/actions/runs/169050565)|2020-07-14T18:13:48Z|0m 28s|
